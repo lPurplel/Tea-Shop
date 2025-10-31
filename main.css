@@ -1,0 +1,46 @@
+nav {
+  background-color: #000000;
+  color: #fff;
+  padding: 1rem;
+  text-align: center;
+  display: flex;
+    justify-content: center;
+    gap: 1rem;
+    
+}
+
+nav a {
+  color: #fff;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+}
+
+nav a:hover {
+  background-color: #000000;
+}
+
+header h1 {
+    background-color: #000000;
+  color: #fff;  
+  margin: 0;
+  font-size: 2rem;
+  align-items: center;
+  display: flex;
+    justify-content: center;
+}
+main .preview {
+    text-align: center;
+    margin-top: 0;
+    img.main-image {
+        max-width: 100%;
+        height: auto;
+    }
+}
+main .The.irreplaceable{
+    text-align: center;
+    margin-top: 0rem;
+}
+main .content {
+    padding: 2rem;
+    text-align: center;
+}
